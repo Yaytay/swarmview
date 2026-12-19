@@ -27,7 +27,7 @@
     "react-json-pretty": "^2.2.0",
     "react-virtuoso": "^4.18.26",
     "recharts": "^3.11.3",
-    "vis-network": "^10.1.5"
+    "vis-network": "^10.1.7"
   },
   "devDependencies": {
     "@babel/core": "^8.1.4",
